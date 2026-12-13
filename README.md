@@ -17,4 +17,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sayansarkar06/leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/sayansarkar06/leetcode_solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Hash Table
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/sayansarkar06/leetcode_solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/sayansarkar06/leetcode_solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
