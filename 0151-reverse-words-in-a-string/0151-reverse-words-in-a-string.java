@@ -19,7 +19,7 @@ class Solution {
             else 
                 p+=s.charAt(i);
         }
-        r=r.stripTrailing(); 
+        r=r.substring(0,r.length()-1); 
         return r;
     }
 }
